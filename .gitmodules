@@ -1,0 +1,6 @@
+[submodule "secondguess"]
+	path = secondguess
+	url = https://github.com/kw0ntum/secondguess.git
+[submodule "GTMarket"]
+	path = GTMarket
+	url = https://github.com/mmteles/GTMarket.git
